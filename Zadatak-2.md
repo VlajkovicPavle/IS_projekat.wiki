@@ -1,4 +1,5 @@
 * Uroš Dimitrijevic 1142/2024
+
 Nactani su su sledeći dijagrami slucaja upotrebe: 
 
 *  pre tour - koji opisuje aktivnosti pre pocetka i tokom trajanja ture korisnika (User) i vodiča (Guide)
