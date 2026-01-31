@@ -4,7 +4,7 @@
 **Indeks**: 1071/2024
 
 **Urađeno za ovaj zadatak:**
-Period nakon praznika, koristio sam ga da razmislim o arhitekturi. Istraživao sam mikroservisi vs monolit, koje tehnologije bi bile dobre za frontend i backend. Dogovorili smo sa Urosem da on napravi C4 dijagrame u sledećem zadatku zajedno sa mojim UI mockup-ovima jer logički ide zajedno.
+Period nakon praznika, koristio sam ga da razmislim o arhitekturi. Istraživao sam mikroservisi vs monolit, koje tehnologije bi bile dobre za frontend i backend. Dogovorio sam se sa Urosem da on napravi C4 dijagrame u sledećem zadatku zajedno sa mojim UI mockup-ovima jer logički ide zajedno.
 
 **Planirano za naredni zadatak:**
 UI mockup-ovi za glavne ekrane aplikacije.
